@@ -30,7 +30,6 @@ import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 import RefreshIcon from "@mui/icons-material/Refresh";
 import WaterDropIcon from "@mui/icons-material/WaterDrop";
 import ShowChartIcon from "@mui/icons-material/ShowChart";
-// import SpeedIcon from "@mui/icons-material/Speed";
 import FiberManualRecordIcon from "@mui/icons-material/FiberManualRecord";
 import io from "socket.io-client";
 import api from "../../utils/api";
